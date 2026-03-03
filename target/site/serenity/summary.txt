@@ -1,10 +1,10 @@
-Serenity report generated 02-03-2026 18:56:18
+Serenity report generated 02-03-2026 19:10:26
 
-Test Cases:         3 
+Test Cases:         2 
 Passed:             2
 Failed:             0
 Failed with errors: 0
 Compromised:        0
-Pending:            1
+Pending:            0
 Ignored:            0
 Skipped:            0
